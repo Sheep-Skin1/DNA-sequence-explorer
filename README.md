@@ -29,7 +29,7 @@ How to run it
 
 Roadmap 
 - [x] Step 1: Count bases, GC and AT content 
-- [] Step 2: Find the complement strand 
+- [x] Step 2: Find the complement strand 
 - [] Step 3: Transcribe DNA into RNA
 - [] Step 4: Read sequences from a FASTA file
 - [] Step 5: Translate DNA into protein
