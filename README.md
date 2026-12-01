@@ -27,6 +27,8 @@ How to run it
 2. Download 'dna_explorer.py'
 3. Open it in IDLE and press F5
 
+How it works
+
 Roadmap 
 - [x] Step 1: Count bases, GC and AT content 
 - [x] Step 2: Find the complement strand 
