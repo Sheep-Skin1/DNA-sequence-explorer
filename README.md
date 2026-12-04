@@ -31,7 +31,7 @@ Roadmap
 - [x] Step 1: Count bases, GC and AT content 
 - [x] Step 2: Find the complement strand 
 - [x] Step 3: Transcribe DNA into RNA
-- [] Step 4: Read sequences from a FASTA file
+- [x] Step 4: Read sequences from a FASTA file
 - [] Step 5: Translate DNA into protein
 - [] Step 6: Analyse a real genome from NCBI 
 - [] Step 7: Make charts of the results 
